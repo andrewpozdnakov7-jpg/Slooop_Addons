@@ -1,0 +1,166 @@
+{
+  "schemaVersion": 1,
+  "id": "soyjak-post-scenes",
+  "version": 1,
+  "type": "animated-webp",
+  "width": 300,
+  "height": 192,
+  "framesPerSecond": 20,
+  "package": {
+    "file": "soyjak-post-scenes-v1.zip",
+    "bytes": 4442000,
+    "sha256": "cf07921a5ac1e8092956d931ac2d843a29be424ff9d6182f639938909a1a28e8"
+  },
+  "files": [
+    {
+      "file": "soy_post_dots_failed.webp",
+      "bytes": 143666,
+      "sha256": "6fee5cb13a2c700a4e8fa1770cbe5668c81f181bcd0580b26ccb77575bb17886"
+    },
+    {
+      "file": "soy_post_dots_failed_still.webp",
+      "bytes": 5714,
+      "sha256": "a8de97cd1f51c7613a912621d5e5edaa16fafc643f1a39edeaecc63544b3fc56"
+    },
+    {
+      "file": "soy_post_dots_sending.webp",
+      "bytes": 482838,
+      "sha256": "85c5cb01cfb85f751a30f4353ace69a822bb394179edf05213536dc8ee3c55ee"
+    },
+    {
+      "file": "soy_post_dots_sending_still.webp",
+      "bytes": 6592,
+      "sha256": "4c9fa99047e620a3a14f596b987a0de8a07d8622d72f14a522b3b9a3fa9eb72c"
+    },
+    {
+      "file": "soy_post_dots_sent.webp",
+      "bytes": 138762,
+      "sha256": "b2b428eb465ae13cc5798c82cbefc4624d888c1beaa652282b95eacade03f6ed"
+    },
+    {
+      "file": "soy_post_dots_sent_still.webp",
+      "bytes": 5996,
+      "sha256": "f7948a07bfcf3014748daa48f27eebf475133a8a96f400f1d4e3cd5cf8e70c39"
+    },
+    {
+      "file": "soy_post_gem_failed.webp",
+      "bytes": 194298,
+      "sha256": "0de07786b8acd65419aeeed0a9487854925f89b7861d1703084949b956a63b16"
+    },
+    {
+      "file": "soy_post_gem_failed_still.webp",
+      "bytes": 9074,
+      "sha256": "d7392460ff892ab4119ca991b42adf10d2bd42fd1cb629c4e85230debe929734"
+    },
+    {
+      "file": "soy_post_gem_sending.webp",
+      "bytes": 368554,
+      "sha256": "bab5192548a96bc79545aafc68bb60357cd7c530a330fc17ad234aa3c499501a"
+    },
+    {
+      "file": "soy_post_gem_sending_still.webp",
+      "bytes": 9806,
+      "sha256": "e893af526f2e131fb3709bf5a5d87809290c5fff7c5d4f84ebb8ffdbe1894b17"
+    },
+    {
+      "file": "soy_post_gem_sent.webp",
+      "bytes": 185192,
+      "sha256": "70544f4aefa412213e043e1e849b057861f52a637ef2920a0287255a55c0d7a3"
+    },
+    {
+      "file": "soy_post_gem_sent_still.webp",
+      "bytes": 9962,
+      "sha256": "7335f795e5e787fb2db4e398531704bdab1c4787cd91ce9611272ac539050627"
+    },
+    {
+      "file": "soy_post_pigeon_failed.webp",
+      "bytes": 190990,
+      "sha256": "4464ac25b8babd153d7ec09beb755bb18c0ed2a5651cb7659b931f2938a45d70"
+    },
+    {
+      "file": "soy_post_pigeon_failed_still.webp",
+      "bytes": 7964,
+      "sha256": "360f43aa0e193dc8fa49b5f58ecbbc2fe2dc060d8726081b4b8aa7e0ef6cb5e8"
+    },
+    {
+      "file": "soy_post_pigeon_sending.webp",
+      "bytes": 575050,
+      "sha256": "341f1b1c11b901e26d81d8a46163a8fa52e53aae6795c3da79bbacf951fdfc12"
+    },
+    {
+      "file": "soy_post_pigeon_sending_still.webp",
+      "bytes": 8144,
+      "sha256": "9f3bba9cba343276ae42edddb8364b77a6796db5929b8bb2223de19856cc6ef5"
+    },
+    {
+      "file": "soy_post_pigeon_sent.webp",
+      "bytes": 106400,
+      "sha256": "4b5521c494bd8022fd479314746c0d383aebc17a3a4ef1638b7e056385d8f32a"
+    },
+    {
+      "file": "soy_post_pigeon_sent_still.webp",
+      "bytes": 2048,
+      "sha256": "ce021d0230047e8cb08430120a8fef80f495d7be86c1b9429d5fc29f30843cf8"
+    },
+    {
+      "file": "soy_post_plane_failed.webp",
+      "bytes": 236280,
+      "sha256": "e482f45e63af719e927554aaad1b7d3b49d7ca5db66daae5c0bbf20eeac0d1e3"
+    },
+    {
+      "file": "soy_post_plane_failed_still.webp",
+      "bytes": 9386,
+      "sha256": "93b5e3d29721763b0ee23707c6e616e8a0a05c3940ce68c5d231963d5203ce05"
+    },
+    {
+      "file": "soy_post_plane_sending.webp",
+      "bytes": 733712,
+      "sha256": "8ba8357d8f8498e5581d8ab92d8131e2d66a08c4c2276bf402fa50981e9fed54"
+    },
+    {
+      "file": "soy_post_plane_sending_still.webp",
+      "bytes": 10312,
+      "sha256": "85f1093d9f371a9d82210c4c4d8107bb83e9c4b4d7577a00f42ad3246bf77e5f"
+    },
+    {
+      "file": "soy_post_plane_sent.webp",
+      "bytes": 224608,
+      "sha256": "82056e59b334efca4414bcb8859b2dd66715dfbfff010ab2179411e647781d52"
+    },
+    {
+      "file": "soy_post_plane_sent_still.webp",
+      "bytes": 8452,
+      "sha256": "63630f95ab38fbc7fcd66fd6648f25abc41e3597236f133bd208754b4a5b580f"
+    },
+    {
+      "file": "soy_post_typing_failed.webp",
+      "bytes": 191990,
+      "sha256": "8e615e963404e54b9db862d611a63f7515fe56e4ee27e87785082066007b78c6"
+    },
+    {
+      "file": "soy_post_typing_failed_still.webp",
+      "bytes": 9064,
+      "sha256": "12c5ea8fb170785784aeae5704a15c8d815b4e1e51753aae301f1c90ccef2f1c"
+    },
+    {
+      "file": "soy_post_typing_sending.webp",
+      "bytes": 389506,
+      "sha256": "1e8eba2f85ab2890e1e275555dc20a87718beedc3081afb6824e7b1b09f7feb2"
+    },
+    {
+      "file": "soy_post_typing_sending_still.webp",
+      "bytes": 9300,
+      "sha256": "f1c6fcdabb6bec19b90ff4fda892a177d8f3a61be69533e15a2094f6138780e9"
+    },
+    {
+      "file": "soy_post_typing_sent.webp",
+      "bytes": 166058,
+      "sha256": "b0a95b4e1d57d7d1580a12a44c78d00276f33c721123babdb790db70ecbc5d1d"
+    },
+    {
+      "file": "soy_post_typing_sent_still.webp",
+      "bytes": 9028,
+      "sha256": "bc038f8bbd7ac5c04aa031dbe5e6d36a2d8b59c36a9b734e3617f8e563cef558"
+    }
+  ]
+}
